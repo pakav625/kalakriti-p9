@@ -20,10 +20,8 @@ All items listed below are **implemented and completed** in the current codebase
 - [x] **Buyer Product Enquiries & Direct Actions** — Streamlined product detail actions focused on **Order** and **Enquire**, with enquiry status tracking (`Pending`, `Replied`, `Closed`).
 - [x] **Real-Time Messaging & Voice Input (`MessagingScreens` & `VoiceMessageInput`)** — Live buyer-seller chat via Supabase Realtime (`postgres_changes`), image attachments, profile avatars, and voice dictation using Android `SpeechRecognizer` with Gemini audio transcription fallback.
 - [x] **Multilingual UI & AI Output (10 Languages)** — Live switching across English, Hindi (`हिन्दी`), Gujarati (`ગુજરાતી`), Marathi (`मराठी`), Tamil (`தமிழ்`), Telugu (`తెలుగు`), Bengali (`বাংলা`), Kannada (`ಕನ್ನಡ`), Malayalam (`മലയാളം`), and Punjabi (`ਪੰਜਾਬੀ`).
-- [x] **Shareable Heritage Craft Cards (`ShareCardHelper`)** — Generates branded `1080×1350` listing cards and shares them via `FileProvider` and the Android Sharesheet.
 - [x] **Offline-Resilient Local Backup & Sync Queue (`LocalMarketplaceStore`)** — Persists drafts, orders, reviews, chat messages, gallery URIs, and pending sync operations locally with retry banners when offline or awaiting cloud setup.
 - [x] **Startup & Rendering Optimizations** — Bounded Coil `AsyncImage` downsampling for bundled craft/hero JPEGs, background `Dispatchers.IO` local hydration, tuned `maxOutputTokens` (`1536`) and chat history windowing (8 turns).
-- [x] **Local JVM & Robolectric Test Suite** — 10 test files covering auth flows, AI assistant, image cropping, photo enhancement, rotation/sync, voice input, localization, and order/UI flows.
 
 ---
 
